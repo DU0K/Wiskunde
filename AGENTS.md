@@ -2,7 +2,7 @@
 - Project name: M5-WIS-Jelle-Unity
 - Unity version: Unity 6000.3.8f1
 - Active game object:
-  - Name: Les4
+  - Name: Sun
   - Tag: Untagged
   - Layer: Default
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->
